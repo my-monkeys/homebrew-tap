@@ -1,13 +1,13 @@
 cask "openmonkeywhisper" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.15.6"
+  version "0.15.7"
 
   on_arm do
-    sha256 "1d749097192207a745d747a7424067f4d07cbb78732f23e6e24586c248130a98"
+    sha256 "e08326d2e6745665dd3efb53ba9ff44441b73747ce0e82f56723fa135aae970d"
   end
   on_intel do
-    sha256 "3e5bc66fb62426756dad375abb5612337cf3f62aa5d32e51c9c73b720c95322f"
+    sha256 "112e390cb872950fa5f5e2ebb21cd0a3bf69529d5accb808ea92470585e998f8"
   end
 
   url "https://github.com/my-monkeys/OpenSuperWhisper/releases/download/v#{version}/OpenSuperWhisper-#{arch}-#{version}.dmg"
